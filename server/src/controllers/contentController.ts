@@ -3,6 +3,7 @@ import {z} from "zod";
 import { Content } from "../models/Content.js";
 
 
+
 // Create content schema
 const createContentSchema = z.object({
     type: z.enum(["document", "tweet", "youtube", "link"]),
