@@ -1,4 +1,4 @@
-import type { jwtPayloadSchema } from "../src/middlewares/AuthZ.ts";
+import type { jwtPayloadSchema } from "../server/src/middlewares/AuthZ.ts";
 
 declare global {
   namespace Express {

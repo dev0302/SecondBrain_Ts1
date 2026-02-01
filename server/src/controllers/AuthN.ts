@@ -23,7 +23,7 @@ type SignupBody = z.infer<typeof signupSchema>
 //   QueryParams
 // >
 
-export const signup = async ( req: Request<{},{},{},SignupBody>, res: Response) => {
+export const signup = async ( req: Request<{},{},SignupBody>, res: Response) => {
 
     try {
 
@@ -104,7 +104,7 @@ export const signup = async ( req: Request<{},{},{},SignupBody>, res: Response) 
 } 
 
 
-// signin
+// signin -------------------------------------
 
 // 1. Zod Schema (Runtime Validation)
 const signinSchema = z.object({

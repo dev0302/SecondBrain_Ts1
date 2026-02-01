@@ -5,6 +5,8 @@ import { model, Schema } from "mongoose";
 export interface IUser extends Document {
     username: string;
     password: string;
+    isBrainShared: boolean,
+    shareLink?: string
 };
 
 // export -> So other files can use this type, by import { IUser } from "./models/user.model";
@@ -46,6 +48,17 @@ const userSchema = new Schema<IUser> (
         password : {
             type: String,
             required: true,
+        },
+
+        isBrainShared: {
+            type: Boolean,
+            default: false,
+        },
+
+        shareLink: {
+            type: String,
+            unique: true,
+            sparse: true, // allows null values
         }
 
     }, { timestamps: true}

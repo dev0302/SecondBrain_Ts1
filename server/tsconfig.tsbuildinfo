@@ -1,0 +1,1 @@
+{"root":["./src/index.ts","./src/config/database.ts","./src/controllers/authn.ts","./src/controllers/braincontroller.ts","./src/controllers/contentcontroller.ts","./src/middlewares/authz.ts","./src/models/content.ts","./src/models/user.ts","./src/routes/userroutes.ts","./types/express.d.ts"],"version":"5.9.3"}
